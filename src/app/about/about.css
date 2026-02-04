@@ -1,0 +1,59 @@
+.about-container {
+  padding: 40px 20px;
+  max-width: 800px;
+  margin: auto;
+}
+
+.about-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 16px;
+  padding: 35px;
+  border-left: 10px solid #ff69b4;
+  box-shadow:
+    0 8px 24px rgba(255, 105, 180, 0.2),
+    0 2px 8px rgba(255, 182, 193, 0.15);
+  position: relative;
+}
+
+.about-card::before {
+  content: '🌸';
+  position: absolute;
+  top: -15px;
+  right: 30px;
+  font-size: 2.5rem;
+  filter: drop-shadow(0 2px 4px rgba(255, 105, 180, 0.3));
+}
+
+.about-card h2 {
+  margin-top: 0;
+  font-size: 1.6rem;
+  color: #ff69b4;
+  border-bottom: 2px solid #ffb6c1;
+  padding-bottom: 12px;
+}
+
+.about-card h3 {
+  color: #c94b6d;
+  font-size: 1.3rem;
+  margin-top: 25px;
+}
+
+.about-card p {
+  line-height: 1.8;
+  color: #555;
+}
+
+.date-display {
+  color: #ff69b4;
+  font-style: italic;
+  margin-top: 20px;
+  display: block;
+  font-weight: 500;
+}
+
+hr {
+  border: none;
+  border-top: 2px dashed #ffb6c1;
+  margin: 25px 0;
+  opacity: 0.6;
+}

@@ -1,0 +1,76 @@
+.section-title {
+  text-align: center;
+  color: #c94b6d;
+  margin: 40px 0 20px 0;
+  font-size: 1.8rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+h3 {
+  color: #ff69b4;
+  font-size: 1.5rem;
+  margin-top: 25px;
+  margin-bottom: 15px;
+  display: inline-block;
+  border-bottom: 2px solid #ffb6c1;
+  padding-bottom: 5px;
+}
+
+.updates-list {
+  list-style: none;
+  padding-left: 0;
+}
+
+.updates-list li {
+  margin-bottom: 25px;
+  padding: 20px;
+  background: linear-gradient(135deg, #fff5f8 0%, #ffe8f0 100%);
+  border-left: 5px solid #ff69b4;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(255, 105, 180, 0.15);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.updates-list li::before {
+  content: '🌸';
+  position: absolute;
+  left: -12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  background: white;
+  border-radius: 50%;
+  padding: 2px;
+}
+
+.updates-list li:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 12px rgba(255, 105, 180, 0.25);
+  background: linear-gradient(135deg, #fff0f5 0%, #ffe0ec 100%);
+}
+
+.updates-list li strong {
+  display: block;
+  margin-bottom: 10px;
+  color: #c94b6d;
+  font-size: 1.1rem;
+}
+
+.updates-list li p {
+  margin: 0;
+  color: #666;
+  line-height: 1.6;
+}
+
+.card > p {
+  color: #555;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+p {
+  color: #c94b6d;
+}
